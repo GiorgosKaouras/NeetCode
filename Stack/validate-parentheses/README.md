@@ -1,5 +1,3 @@
-# Valid Parentheses
-
 ## Problem Description
 
 You are given a string `s` consisting of the following characters: `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`.
