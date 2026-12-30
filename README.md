@@ -1,5 +1,5 @@
 ## About LeetCode
-NeetCode functions as a step-by-step roadmap tailored for systematic algorithmic learning:
+LeetCode functions as a step-by-step roadmap tailored for systematic algorithmic learning:
 
 * **Graded Difficulty:** Problems progress naturally from fundamentals to advanced applications, allowing you to build intuition without hitting a steep difficulty wall.
 * **Pattern-Based Organization:** Categorized by core patterns: Arrays & Hashing, Binary Search, Graphs, Dynamic Programming
